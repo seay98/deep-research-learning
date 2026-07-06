@@ -11,7 +11,7 @@ from langchain_core.runnables import RunnableConfig
 from langsmith import Client
 
 from deep_research.prompts import BRIEF_CRITERIA_PROMPT, BRIEF_HALLUCINATION_PROMPT
-from deep_research.schemas import AgentInputState, Criteria, NoAssumptions
+from deep_research.schemas_scope import AgentInputState, Criteria, NoAssumptions
 from deep_research.research_agent_scope import scope_research
 
 load_dotenv()

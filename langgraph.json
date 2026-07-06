@@ -1,7 +1,8 @@
 {
   "dependencies": ["."],
   "graphs": {
-    "scope_research": "./src/deep_research/research_agent_scope.py:scope_research"
+    "scope_research": "./src/deep_research/research_agent_scope.py:scope_research",
+    "researcher_agent": "./src/deep_research/research_agent.py:researcher_agent"
   },
   "env": ".env"
 }   

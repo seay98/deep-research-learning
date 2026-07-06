@@ -9,8 +9,9 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Command
 from pydantic import SecretStr
 
-from deep_research.schemas import AgentInputState, AgentState, ClarifyWithUser, ResearchQuestion
+from deep_research.schemas_scope import AgentInputState, AgentState, ClarifyWithUser, ResearchQuestion
 from deep_research.prompts import clarify_with_user_instructions, transform_messages_into_research_topic_prompt
+from deep_research.utils import get_today_str
 
 load_dotenv()
 
@@ -18,12 +19,6 @@ api_key = os.getenv('ARK_API_KEY')
 
 if not api_key:
     raise ValueError("ARK_API_KEY is not set in the environment variables.")
-
-# ===== UTILITY FUNCTIONS =====
-
-def get_today_str() -> str:
-    """Get current date in a human-readable format."""
-    return datetime.now().strftime("%a %b %d, %Y")
 
 # ===== CONFIGURATION =====
 

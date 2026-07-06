@@ -11,4 +11,5 @@ dependencies = [
     "langgraph-cli[inmem]>=0.4.30",
     "langsmith>=0.9.4",
     "python-dotenv>=1.2.2",
+    "tavily-python>=0.7.26",
 ]
