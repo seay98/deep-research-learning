@@ -61,8 +61,8 @@ LANGSMITH_API_KEY=your_langsmith_api_key
 The project currently uses OpenAI-compatible models served through Volcengine
 ARK:
 
-- `doubao-seed-1-8-251228` for scoping, research, and webpage summarization.
-- `glm-5-2-260617` for research compression and supervisor coordination.
+- `doubao-seed-1.8` for scoping, research, and webpage summarization.
+- `glm-5.2` for research compression and supervisor coordination.
 
 ## Run
 
