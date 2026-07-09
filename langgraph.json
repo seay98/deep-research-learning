@@ -3,7 +3,8 @@
   "graphs": {
     "scope_research": "./src/deep_research/research_agent_scope.py:scope_research",
     "researcher_agent": "./src/deep_research/research_agent.py:researcher_agent",
-    "supervisor_agent": "./src/deep_research/research_agents_supervisor.py:supervisor_agent"
+    "supervisor_agent": "./src/deep_research/research_agents_supervisor.py:supervisor_agent",
+    "full_agent": "./src/deep_research/research_agent_full.py:full_agent"
   },
   "env": ".env"
 }   
